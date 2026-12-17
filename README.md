@@ -1,0 +1,1 @@
+Static site for BlairsLab (blairslab.co.nz), a small website refresh service for small businesses in Ballarat and regional Victoria. Plain HTML and one CSS file served from the repo root by GitHub Pages (custom domain via CNAME); no build step, scripts, cookies or analytics. Edit the HTML files directly.
